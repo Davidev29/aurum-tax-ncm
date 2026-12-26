@@ -8,8 +8,8 @@
  * refletem automaticamente — sem hardcode.
  *
  * Os pontos de fixação antigos eram:
- * - `REF_DEFAULT = { IBS: 19, CBS: 11.3 }` (constante de fallback)
- * - `REF_FONTE.soma = 30.3` (derived fallback)
+ * - `REF_DEFAULT = { IBS: 16, CBS: 10.5 }` (constante de fallback)
+ * - `REF_FONTE.soma = 26.5` (derived fallback)
  *
  * Agora tudo é derivado da base oficial.
  */

@@ -229,18 +229,18 @@ describe('camada 1 — regrasDoCnae (sempre retorna regra)', () => {
 /* ------------------------------------------------- refPorAno --- */
 
 describe('refPorAno (ano explícito, REF_DEFAULT intacto)', () => {
-  it('2026 → ano-teste 0,1% + 0,1%', () => {
-    expect(refPorAno(2026)).toMatchObject({ refIBS: 0.1, refCBS: 0.1, emTransicao: false })
+  it('2026 → ano-teste 0,1% + 0,9%', () => {
+    expect(refPorAno(2026)).toMatchObject({ refIBS: 0.1, refCBS: 0.9, emTransicao: false })
   })
 
-  it('2027 → IBS teste + CBS plena 8,8%', () => {
+  it('2027 → IBS teste + CBS plena 10,5%', () => {
     expect(refPorAno(2027)).toMatchObject({ refIBS: 0.1, refCBS: CBS_REF_PADRAO, emTransicao: false })
-    expect(CBS_REF_PADRAO).toBe(8.8)
+    expect(CBS_REF_PADRAO).toBe(10.5)
   })
 
-  it('2033 → REF_DEFAULT {19, 11.3} (fixo, nunca muda)', () => {
-    expect(REF_DEFAULT).toEqual({ IBS: 19, CBS: 11.3 })
-    expect(refPorAno(2033)).toMatchObject({ refIBS: 19, refCBS: 11.3, emTransicao: false })
+  it('2033 → REF_DEFAULT {16, 10.5} (fixo, nunca muda)', () => {
+    expect(REF_DEFAULT).toEqual({ IBS: 16, CBS: 10.5 })
+    expect(refPorAno(2033)).toMatchObject({ refIBS: 16, refCBS: 10.5, emTransicao: false })
     expect(refPorAno(ANO_REFERENCIA_PADRAO)).toMatchObject({ refIBS: REF_DEFAULT.IBS, refCBS: REF_DEFAULT.CBS })
   })
 

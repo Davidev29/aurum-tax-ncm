@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "tipo": "parametros-referencia",
-  "vigenciaInicio": "2027-01-01",
+  "vigenciaInicio": "2027-03-01",
   "vigenciaFim": null,
-  "ato": "LC 214/2025 — alíquotas de referência (confirmar o ato vigente — Res. CGIBS — antes de cada entrega)",
-  "refIBS": 19,
-  "refCBS": 11.3,
-  "soma": 30.3,
+  "ato": "LC 214/2025 + Res. Senado 61/2026 (CBS 10,5%) + STF 21/12/2026 (início 01/03/2027)",
+  "refIBS": 16,
+  "refCBS": 10.5,
+  "soma": 26.5,
   "fonteUrl": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
   "shaFonte": null,
   "nota": "EDITÁVEL pelo usuário em Configurações → Alíquotas (a alteração local tem precedência sobre este arquivo). Valores de referência — não são fato escriturável."

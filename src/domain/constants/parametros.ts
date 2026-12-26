@@ -5,7 +5,7 @@
  * `carregarParametrosRef()` + `referencia-service.ts`). Este módulo é o
  * ESPELHO embarcado no bundle (fallback offline quando o fetch falha).
  *
- * ESTIMATIVA, não fato: `refIBS 19 / refCBS 11.3 (soma 30.3)` DEVEM ser
+ * ESTIMATIVA, não fato: `refIBS 16 / refCBS 10.5 (soma 26.5)` DEVEM ser
  * confrontados com o ato vigente (LC 214/2025 e regulamentação) antes de
  * cada entrega fiscal. A UI exibe o banner de fallback sempre que a tabela
  * não pôde ser lida (ver `BANNER_REF_FALLBACK` em `referencia-service.ts`).
@@ -27,12 +27,12 @@ export interface ParametrosReferencia {
 export const PARAMETROS_REF: ParametrosReferencia = {
   schema: 1,
   tipo: 'parametros-referencia',
-  vigenciaInicio: '2027-01-01',
+  vigenciaInicio: '2027-03-01',
   vigenciaFim: null,
-  ato: 'LC 214/2025 — alíquotas de referência (estimativa; confirmar ato vigente antes de cada entrega)',
-  refIBS: 19,
-  refCBS: 11.3,
-  soma: 30.3,
+  ato: 'LC 214/2025 + Res. Senado 61/2026 (CBS 10,5%) + STF 21/12/2026 (início 01/03/2027) — estimativa; confirmar ato vigente',
+  refIBS: 16,
+  refCBS: 10.5,
+  soma: 26.5,
   fonteUrl: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm',
   shaFonte: null,
 } as const

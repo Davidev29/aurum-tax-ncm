@@ -59,7 +59,7 @@ import { db } from '@/infrastructure/db/schema'
 /* ---------------------------------------------------------- ano de referência --- */
 
 /** CBS plena de 2027 em % (fração 0,088 — LC 214/2025, ano de transição). */
-export const CBS_REF_PADRAO = 8.8
+export const CBS_REF_PADRAO = 10.5
 
 /** Ano de referência padrão: regime pleno (REF_DEFAULT). */
 export const ANO_REFERENCIA_PADRAO = 2033
@@ -81,16 +81,16 @@ export interface ReferenciaAnual {
 /**
  * Referência IBS/CBS por ano (PLAN 09 princípio 7 — ano explícito em todo veredito).
  *
- * - 2026 → ano-teste LC 214 (0,1% + 0,1%);
- * - 2027 → CBS plena (8,8%) + IBS em teste (0,1%);
- * - 2033 → regime pleno (`REF_DEFAULT` {19, 11.3});
+ * - 2026 → ano-teste LC 214 (IBS 0,1% + CBS 0,9%);
+ * - 2027 → CBS plena (10,5%) + IBS em teste (0,1%);
+ * - 2033 → regime pleno (`REF_DEFAULT` {16, 10.5});
  * - demais anos (2028–2032, transição IBS×ICMS/ISS) → valores 2033 com
  *   `emTransicao: true` (a UI carimba o aviso; nenhum número é inventado).
  */
 export function refPorAno(anoReferencia: unknown): ReferenciaAnual {
   const ano = Number(anoReferencia)
   if (ano === 2026) {
-    return { refIBS: 0.1, refCBS: 0.1, emTransicao: false, rotulo: '2026 — ano-teste (LC 214)' }
+    return { refIBS: 0.1, refCBS: 0.9, emTransicao: false, rotulo: '2026 — ano-teste (LC 214)' }
   }
   if (ano === 2027) {
     return {
