@@ -17,7 +17,7 @@
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](./vite.config.ts)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](./tsconfig.json)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](./src/index.css)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
+[![License: Uso pessoal](https://img.shields.io/badge/License-Uso%20pessoal-red.svg?style=for-the-badge)](./LICENSE)
 
 <br/>
 
@@ -83,7 +83,7 @@ flowchart LR
 | 🧾 **NF-e XML (2 layouts)** | `NfeXmlPolida` (padrão: veredito → ação → 5 abas, zero canvas, count-up, `localStorage['xml-layout']`, memo único da apuração) + `NfeXml` clássica (Chart.js via registro central). Hero executivo, entradas × saídas, quarentena, ranking de fornecedores, top produtos/NCM/CFOP/CST, confronto Antigo × Novo, evolução mensal, apuração **assistida** (crédito **efetivo** do XML abate o saldo; estimativa via NCM é informativa), bloco **Naturezas da operação**, selo **CEST/ST** (1.010 registros, “sujeito a ST”), prioridade vigente **base oficial › manual › regra do produto (SKU+empresa) › 1ª oficial/regra geral**, **conferência do XML** por produto, **escolha de tributação** entre as regras oficiais do NCM (salva como reclassificação manual e propaga), relatório + modal, XMLs arquivados em `%APPDATA%/Aurum Tax NCM/xml/<cnpj>/<chave>.xml` |
 | 📦 **Produtos & 🏢 Empresas** | Multi-empresa (CNPJ, razão social, fantasia, lote), produtos vinculados à empresa ativa, filtro rápido, paginação, exports CSV/JSON/PDF, idempotência em importações repetidas |
 | 📚 **Tabelas auxiliares** | 8 listas editáveis via `AUX_META`: CST IBS/CBS, cClassTrib, NCM vigente, vínculo NCM×Classificação, CFOP, CST ICMS, CST PIS/COFINS (+ CNAE). Criar/editar/excluir com validação |
-| ⚖️ **Legislação** | LC 214/2025 + Decreto 12.955/2026 + Res. CGIBS 6/2026 + RICMS-CE + portais, leitura in-app via `ModalLegislacao`, deep-link `#art128` etc. |
+| ⚖️ **Legislação** | LC 214/2025 + LC 227/2026 + LC 235/2026 + LC 242/2026 + Decreto 12.955/2026 + Decreto 13.194/2026 + Res. CGIBS 6/2026 + 13/2026 + 23/2026 + Res. Senado 61/2026 + RICMS-CE + portais, leitura in-app via `ModalLegislacao`, deep-link `#art128` etc. |
 | 🖨️ **Emitente timbrado** | Razão social, CNPJ, logo, cor, rodapé — cabeçalho de todos os PDFs + modal de preview |
 | 🔄 **Atualização e bases** | GitHub Releases públicas (Configurações → Atualização, com snapshot pré-update do banco). Bases embutidas renovadas a cada release. Complementos online: Siscomex + CFF + BrasilAPI (com fallback manual). Backup/restauração JSON das 27 tabelas (KEK e resumos fora por construção), idempotente, com validação prévia, manifesto por tabela, bloqueio de backup parcial sem confirmação, transação tudo-ou-nada e snapshot pré-restore |
 | 🌙 **UX** | Tema claro/escuro, responsivo, sidebar recolhível (desktop) / drawer (móvel), transições em carrossel com respeito a `prefers-reduced-motion`, toasts 3,4 s, skeleton/count-up + barreira de erro por view (`ErroFatal`, sem tela em branco), code-splitting por tela, fundo global animado |
@@ -373,17 +373,17 @@ Não. São motores separados: **Consulta NCM** simula IBS/CBS por NCM (com simul
 
 ## ◈ Dívidas e próximos passos honestos
 
-- [ ] Alinhar `package.json` (`UNLICENSED` + `private`) com o `LICENSE` MIT — decidir se publica ou mantém interno
+- [x] ~~Alinhar `package.json` (`UNLICENSED` + `private`) com o `LICENSE` MIT~~ — **resolvido**: `LICENSE` agora é licença de uso pessoal (todos os direitos reservados) e `package.json` usa `private: true` + `"license": "SEE LICENSE IN LICENSE"` (npm segue interno)
 
 ---
 
 ## 📄 Licença
 
-Ver [LICENSE](./LICENSE) (MIT — copyright Francisco Davi Carneiro Brito, 2026). Termos do instalador: [`build/LICENCA.txt`](./build/LICENCA.txt) (venda avulsa, v1.2 Nov/2026); histórico de versões: [`CHANGELOG.md`](./CHANGELOG.md).
+[LICENSE](./LICENSE) — **licença de uso pessoal, todos os direitos reservados** (© 2026 Francisco Davi Carneiro Brito / Aurum Bit Labs & Studios LTDA). Uso, execução e estudo para fins pessoais são permitidos; redistribuição, sublicenciamento e uso comercial exigem o contrato de venda avulsa ([`build/LICENCA.txt`](./build/LICENCA.txt)) ou autorização expressa do titular. Histórico de versões: [`CHANGELOG.md`](./CHANGELOG.md).
 
-> Nota: `package.json` declara `private: true` + `UNLICENSED` (não publicado no npm). Vale o texto do arquivo `LICENSE` para o código-fonte.
+> Nota: `package.json` declara `private: true` + `"license": "SEE LICENSE IN LICENSE"` (não publicado no npm). Vale o texto do arquivo `LICENSE` para o código-fonte.
 
-Base legal: [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) · [Decreto 12.955/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm) · [Res. CGIBS nº 6/2026](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf)
+Base legal: [LC 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) · [LC 227/2026](https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/lcp/lcp227.htm) · [LC 235/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm) · [LC 242/2026](https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/lcp/lcp242.htm) · [Decreto 12.955/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm) · [Decreto 13.194/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm) · [Res. CGIBS nº 6/2026](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf) · [Res. Senado 61/2026](https://legis.senado.leg.br/norma/44612226/publicacao/44616287)
 
 <div align="center">
 

@@ -21,7 +21,7 @@ Classificação tributária precisa e automatizada que garante conformidade com 
 - [x] Backup/restore JSON transacional (27 tabelas), snapshot pré-restore, integridade no boot
 - [x] Relatórios PDF/CSV/JSON timbrados (emitente configurável)
 - [x] Atualização via GitHub Releases (auto-update opcional, download só sob comando)
-- [x] Licença MIT no código-fonte (`LICENSE`); termos do instalador em `build/LICENCA.txt`/`.rtf` (venda avulsa a partir da v1.1.0)
+- [x] Licença de uso pessoal no código-fonte (`LICENSE`, todos os direitos reservados — ex-MIT); termos do instalador em `build/LICENCA.txt`/`.rtf` (venda avulsa a partir da v1.1.0)
 - [x] Tour guiado sob demanda; empresas multi-CNPJ; produtos; tabelas auxiliares; legislação in-app
 - [x] **v1.1.0**: app entra direto (sem assistente de instalação e sem portão de licença) — venda avulsa
 
@@ -32,7 +32,7 @@ Classificação tributária precisa e automatizada que garante conformidade com 
 - [ ] Endurecer o renderer (CSP) e revisar o IPC do processo main — ver assessment 2026-11-13 (sandbox, `openExternal`, allowlist, redirects do `rede:buscar-texto`)
 - [ ] Refatorar monstros de código (`NfeXml.tsx`) e reduzir dívidas da avaliação 2026-11-13 (catches engolidos, Clean Architecture nominal, CI mínimo)
 - [ ] Avaliar a extração do módulo Simples como calculadora standalone (`docs/PROMPT_TECNICO_CALCULADORA_SIMPLES_NACIONAL.md`)
-- [ ] Decidir publicação do pacote no npm/GitHub Releases vs. interno (LICENSE-MIT vs `private`/`UNLICENSED`)
+- [ ] Decidir publicação do pacote no npm/GitHub Releases vs. interno (licença já definida: uso pessoal — `SEE LICENSE IN LICENSE` + `private`)
 
 ### Out of Scope
 

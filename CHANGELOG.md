@@ -21,6 +21,7 @@
   - Aba mostra origem vigente (`Tabela do programa` / `Estimativa` / `Seu ajuste`) e soma calculada
   - Store `useReferencia` passa a refletir o override em tempo real, inclusive no XML (via store `useNfe`)
 - Testes: `referencia-override.test.ts` (5 casos) + `nbs-oficial-base.test.ts` (12 casos); total: **174 suítes · 1.963 casos**
+- **Licença do código-fonte: MIT → uso pessoal (todos os direitos reservados).** `LICENSE` reescrito como licença proprietária (uso pessoal; redistribuição, sublicenciamento e uso comercial só pelo contrato de venda avulsa ou autorização expressa do titular); `package.json` passa a `"license": "SEE LICENSE IN LICENSE"` + `private: true`. Fecha a dívida declarada do README (MIT vs. `UNLICENSED`); termos do instalador (`build/LICENCA.txt`/`.rtf`) inalterados
 
 ## v1.2.0 — 2026-11-13
 

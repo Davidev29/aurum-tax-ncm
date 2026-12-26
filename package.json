@@ -5,7 +5,7 @@
   "description": "Aurum Tax NCM — Classificador fiscal da Reforma Tributária (LC 214/2025). Classifica por NCM e gera relatórios.",
   "author": "Aurum Bit Labs & Studios LTDA",
   "copyright": "© Aurum Bit Labs & Studios LTDA. Todos os direitos reservados.",
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "engines": {
     "node": ">=22"

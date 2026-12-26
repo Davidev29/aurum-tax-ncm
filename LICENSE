@@ -1,21 +1,61 @@
-﻿MIT License
+﻿LICENÇA DE USO PESSOAL — AURUM TAX NCM
+══════════════════════════════════════
 
-Copyright (c) 2026 Francisco Davi Carneiro Brito
+Copyright (c) 2026 Francisco Davi Carneiro Brito — Aurum Bit Labs & Studios LTDA
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+LEIA COM ATENÇÃO. Este é um acordo de licença de software proprietário — NÃO é
+uma licença de código aberto. Ao usar, copiar ou compilar este software você
+aceita integralmente estes termos. Se não concordar, não utilize o software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. PROPRIEDADE. O software "Aurum Tax NCM" e seu código-fonte são propriedade
+   exclusiva do titular, protegidos pelas Leis nº 9.609/1998 e nº 9.610/1998.
+   Nenhum direito de propriedade intelectual é cedido além do expressamente
+   previsto nesta licença.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. CONCESSÃO — USO PESSOAL. O titular concede licença gratuita, não exclusiva,
+   revogável e intransferível, para que VOCÊ use, execute e estude o software
+   APENAS para fins pessoais, em máquinas sob seu controle direto.
+
+3. RESTRIÇÕES. É vedado a qualquer pessoa, sem autorização prévia, expressa e
+   por escrito do titular:
+   a) copiar, distribuir, publicar, sublicenciar, ceder, revender ou oferecer
+      o software, seu código-fonte ou partes deles, em qualquer meio;
+   b) usar o software ou obras derivadas para fins comerciais;
+   c) modificar o software para distribuição a terceiros, ou remover,
+      ocultar ou alterar avisos de titularidade;
+   d) realizar engenharia reversa, salvo nas hipóteses expressamente
+       permitidas por lei.
+
+4. USO COMERCIAL. A exploração comercial do produto — inclusive uso em
+   atividade empresarial de terceiros — ocorre exclusivamente por meio do
+   contrato de venda avulsa ("build/LICENCA.txt" — licença de uso local,
+   não exclusiva e intransferível) ou de autorização escrita do titular.
+   Este documento rege apenas o código-fonte; nada aqui altera os termos do
+   produto adquirido.
+
+5. CONTRIBUIÇÕES. Alterações, correções ou contribuições enviadas ao titular
+   são incorporadas ao software e permanecem de propriedade exclusiva do
+   titular, sem remuneração adicional.
+
+6. COMPONENTES DE TERCEIROS. As bibliotecas de terceiros (ver
+   "package-lock.json") mantêm suas próprias licenças, que não são alteradas
+   por este documento e devem ser respeitadas.
+
+7. RESCISÃO. O descumprimento de qualquer cláusula rescinde esta licença
+   automaticamente, sem aviso. Cessado o direito de uso, o software e todas
+   as cópias devem ser eliminados.
+
+8. SEM GARANTIA. O software é fornecido "COMO ESTÁ", sem garantias de qualquer
+   natureza, expressas ou implícitas, incluindo adequação a uma finalidade
+   específica e não violação. Em nenhuma hipótese o titular responde por
+   danos diretos, indiretos, lucros cessantes ou multas fiscais decorrentes
+   do uso. O software é ferramenta de APOIO: não substitui julgamento
+   profissional nem garante resultado perante o Fisco.
+
+9. LEI E FORO. Aplica-se a lei brasileira (Lei de Software, Código Civil e
+   Marco Civil da Internet, no que couber). Foro de Fortaleza/CE, ressalvada
+   a competência legal do consumidor pessoa física.
+
+────────────────────────────────────────────────────────────────────────────
+Titular: FRANCISCO DAVI CARNEIRO BRITO — AURUM BIT LABS & STUDIOS LTDA
+CNPJ 44.366.379/0001-23 · Fortaleza/CE, Brasil · privacy@aurumbit.com.br
