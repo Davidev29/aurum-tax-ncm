@@ -48,8 +48,8 @@ revender, distribuir cópias não autorizadas, usar para fim ilícito, remover
 marcas/avisos da Aurum. Descumprimento autoriza suspensão de atualizações e
 suporte e a rescisão por justa causa.
 
-5. BASE TRIBUTÁRIA DE REFERÊNCIA. EC 132/2023, LC 214/2025 (IBS/CBS/IS),
-Decreto 12.955/2026 (CBS), Resolução CGIBS 6/2026 (IBS) e NT 2025.002 da
+5. BASE TRIBUTÁRIA DE REFERÊNCIA. EC 132/2023, LC 214/2025 + LC 227/2026 + LC 235/2026 + LC 242/2026 (IBS/CBS/IS),
+Decreto 12.955/2026 (CBS), Decreto 13.194/2026, Resolução CGIBS 6/2026 + 13/2026 + 23/2026 (IBS), Res. Senado 61/2026 e NT 2025.002 da
 NF-e, conforme a versão instalada. Base embutida versionada (NCM, CST,
 cClassTrib, nomenclatura, NBS, CNAE, grafo fiscal) renovada a cada release do
 programa. A Reforma está em transição: em caso de divergência, vale o texto
