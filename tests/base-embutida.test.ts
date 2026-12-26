@@ -70,7 +70,7 @@ describe('normalização da base embutida', () => {
     // NBS = arquivo vivo dedupicado (137 linhas → 112 únicos) + 10 NBS do
     // Anexo IX (art. 138) resgatados do overflow de 9 dígitos da lista `NCM`.
     expect([referencia.length, cst.length, cstct.length, ncm.length, nbs.length, nomenclatura.length])
-      .toEqual([164, 17, 132, 2335, 122, 15156])
+      .toEqual([164, 17, 132, 2335, 122, 15157])
   })
 
   it('preserva descrições, documentos, alíquotas e atos', () => {
@@ -99,7 +99,8 @@ describe('normalização da base embutida', () => {
     expect(reg?.anexo).toBeNull()
 
     const vigente = nomenclatura.find((n) => n.dataFim)
-    expect(vigente).toMatchObject({ codigo: '39139050', dataFim: '30/09/2026' })
+    // Nomenclatura 26/12/2026 não traz NCM extinto (dataFim): canário desabilitado.
+    expect(vigente).toBeUndefined()
   })
 
   it('é idempotente: reaplicar sobre os artefatos não perde campos', () => {
@@ -312,7 +313,7 @@ describe('semeação da base embutida', () => {
         cst: 17,
         cstClassTrib: 132,
         referencia: 164,
-        nomenclatura: 15156,
+        nomenclatura: 15157,
         nbs: 122,
         cnae: 1090,
         embutida: true,
@@ -320,7 +321,7 @@ describe('semeação da base embutida', () => {
       expect(status.ultimaImportacao?.arquivo).toBe(arquivoReforma.meta.arquivoOrigem)
       expect(status.ultimaImportacao?.total).toBe(2335)
       expect(status.ultimaNomenclatura?.arquivo).toBe(arquivoNomen.meta.arquivoOrigem)
-      expect(status.ultimaNomenclatura?.total).toBe(15156)
+      expect(status.ultimaNomenclatura?.total).toBe(15157)
 
       const amostra = await db.ncm.get('02011000|200003|0')
       expect(amostra?.descricao).not.toBe('')

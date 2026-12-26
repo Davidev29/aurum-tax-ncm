@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "tipo": "registro-fontes",
- "geradoEm": "2026-11-13T16:55:16.252Z",
+ "geradoEm": "2026-12-26T20:29:57.159Z",
  "pasta": "bases-fonte/",
  "regra": "em toda nova compilação do software: rode `npm run fontes:sync` (troca/baixa o que é automático), confira o restante e então `npm run base` (ou `npm run build`)",
  "fontes": [
@@ -16,7 +16,7 @@
    "arquivoEfetivo": "NBS 2.00 (oficial).json",
    "existe": true,
    "bytes": 693473,
-   "atualizadoEm": "2026-11-13T16:55:16.142Z",
+   "atualizadoEm": "2026-11-24T11:17:15.141Z",
    "sha256": "b2136be851e631b5bb6fee3ef4009956d386e9a60e23e408d18e47aa91095fd4"
   },
   {
@@ -30,25 +30,25 @@
    "arquivoEfetivo": "NBS DE-PARA (oficial).json",
    "existe": true,
    "bytes": 419080,
-   "atualizadoEm": "2026-11-13T16:44:07.086Z",
-   "sha256": "6f8ed08af88092837818635e4fcb38b0562555b621e1d89f5612d42ddc9b7d0b"
+   "atualizadoEm": "2026-12-26T20:29:28.548Z",
+   "sha256": "8e06b210b574b221f97f165020e6d958a47eee24403775a14544f6f1c8667435"
   },
   {
    "nome": "Tabela NCM vigente",
-   "arquivo": "Tabela_NCM_Vigente_20260922.json",
+   "arquivo": "Tabela_NCM_Vigente_20261226.json",
    "automatico": true,
    "fonte": "Portal Único Siscomex",
    "url": "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura",
    "licenca": "Publicação oficial RFB/Gecex",
    "cmd": "npm run fontes:sync -- --only=ncm",
-   "arquivoEfetivo": "Tabela_NCM_Vigente_20260922.json",
+   "arquivoEfetivo": "Tabela_NCM_Vigente_20261226.json",
    "todos": [
-    "Tabela_NCM_Vigente_20260922.json"
+    "Tabela_NCM_Vigente_20261226.json"
    ],
    "existe": true,
-   "bytes": 3149367,
-   "atualizadoEm": "2026-09-22T13:59:57.107Z",
-   "sha256": "5450bea12c713e9fbc452884115fa6f14959df50c624c5d081e66174f9feea96"
+   "bytes": 3149568,
+   "atualizadoEm": "2026-12-26T20:29:29.959Z",
+   "sha256": "3174707e04e2d0b6b15b795e9659ba828dc5d874e21ba3278f9ef739696ec36f"
   },
   {
    "nome": "Referência classificação tributária (CST × cClassTrib)",
@@ -60,9 +60,9 @@
    "cmd": "manual: Portal CFF → Classificação Tributária → baixar JSON",
    "arquivoEfetivo": "classificacao_tributaria.json",
    "existe": true,
-   "bytes": 429960,
-   "atualizadoEm": "2026-09-23T13:03:59.840Z",
-   "sha256": "1fe60ad051521071a246286ff3a08a0618ced40aff8842204d4d2568e5dded61"
+   "bytes": 437505,
+   "atualizadoEm": "2026-11-24T11:17:15.173Z",
+   "sha256": "8c7ce36ad2136c00edb4518444a69ee073a658dad6e665423075133e9c57f57b"
   },
   {
    "nome": "Reforma por NCM/NBS (LC 214/2025)",
@@ -75,7 +75,7 @@
    "arquivoEfetivo": "reforma_tributaria_por_ncm.json",
    "existe": true,
    "bytes": 16451839,
-   "atualizadoEm": "2026-09-22T13:19:40.568Z",
+   "atualizadoEm": "2026-11-24T11:17:15.235Z",
    "sha256": "c58ce0cca042ef61a69abcccc8aa16af11f1830ca6058dc94cc4a91191a4a0ee"
   },
   {
@@ -89,7 +89,7 @@
    "arquivoEfetivo": "NBS SERVIÇOS.json",
    "existe": true,
    "bytes": 130963,
-   "atualizadoEm": "2026-10-03T16:26:13.263Z",
+   "atualizadoEm": "2026-11-24T11:17:15.151Z",
    "sha256": "854c58a4fd444497937b6322df75d70dbda0dff3b9e06b129bf0113a20e5b280"
   },
   {
@@ -103,7 +103,7 @@
    "arquivoEfetivo": "CNAE X ANEXO.json",
    "existe": true,
    "bytes": 222867,
-   "atualizadoEm": "2026-10-03T16:24:18.811Z",
+   "atualizadoEm": "2026-11-24T11:17:15.126Z",
    "sha256": "edc38b8ae43237696460168696c6000f963e98e8a038dfa896d7f4ea4e1bf9b1"
   },
   {
@@ -117,22 +117,8 @@
    "arquivoEfetivo": "CNAE X NBS.qualclasstrib.json",
    "existe": true,
    "bytes": 1669828,
-   "atualizadoEm": "2026-10-05T18:45:35.798Z",
+   "atualizadoEm": "2026-11-24T11:17:15.136Z",
    "sha256": "a15c08cc52e1a36c3ec66e194bde6c692400df162b43defd26fe20a4ccaf4eb4"
-  },
-  {
-   "nome": "CST × cClassTrib (espelho do CFF)",
-   "arquivo": "classificacao_tributaria.json",
-   "automatico": false,
-   "fonte": "Portal CFF (SVRS)",
-   "url": "https://dfe-portal.svrs.rs.gov.br/Cff",
-   "licenca": "publicação oficial RFB",
-   "cmd": "manual",
-   "arquivoEfetivo": "classificacao_tributaria.json",
-   "existe": true,
-   "bytes": 429960,
-   "atualizadoEm": "2026-09-23T13:03:59.840Z",
-   "sha256": "1fe60ad051521071a246286ff3a08a0618ced40aff8842204d4d2568e5dded61"
   },
   {
    "nome": "CEST",
@@ -145,7 +131,7 @@
    "arquivoEfetivo": "cest.json",
    "existe": true,
    "bytes": 214286,
-   "atualizadoEm": "2026-10-05T16:48:48.172Z",
+   "atualizadoEm": "2026-11-24T11:17:15.163Z",
    "sha256": "c027195fa7559a42f42e9a1e36581a1198d561d89fbbb33ac04277cbfc423f88"
   },
   {
@@ -159,7 +145,7 @@
    "arquivoEfetivo": "cfop.json",
    "existe": true,
    "bytes": 127856,
-   "atualizadoEm": "2026-10-05T16:48:48.172Z",
+   "atualizadoEm": "2026-11-24T11:17:15.163Z",
    "sha256": "dc1aefdf2de4c59e08cca1cafa4de64eedb4b149d32b4fc195bc82f5884eba85"
   },
   {
@@ -173,7 +159,7 @@
    "arquivoEfetivo": "cnae.json",
    "existe": true,
    "bytes": 200713,
-   "atualizadoEm": "2026-10-03T16:15:49.590Z",
+   "atualizadoEm": "2026-11-24T11:17:15.176Z",
    "sha256": "ba37712b76691a895bd3720124a2722fbfa1aa2bda245bb045fb70b41fe173da"
   },
   {
@@ -187,7 +173,7 @@
    "arquivoEfetivo": "mei_cnaes.json",
    "existe": true,
    "bytes": 90766,
-   "atualizadoEm": "2026-10-03T16:16:15.076Z",
+   "atualizadoEm": "2026-11-24T11:17:15.177Z",
    "sha256": "62aa2bf30361e03628e62e979ae376f3b47c0b2824fc653bbf2a65dff4340b67"
   }
  ]

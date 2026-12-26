@@ -127,7 +127,7 @@ describe('ouro NCM (base embutida completa)', () => {
       stats.referencia, stats.cst, stats.cstClassTrib, stats.ncm, stats.nomenclatura,
     ])
     expect([stats.referencia, stats.cst, stats.cstClassTrib, stats.ncm, stats.nomenclatura])
-      .toEqual([164, 17, 132, 2335, 15156])
+      .toEqual([164, 17, 132, 2335, 15157])
   })
 
   it('as expectativas de redução/anexo existem na base versionada', () => {
@@ -140,7 +140,8 @@ describe('ouro NCM (base embutida completa)', () => {
     }
     expect(vinculoDe('10051000', '200034')).toMatchObject({ cst: '200', reducao: 0.6 })
     expect(vinculoDe('02011000', '200003')).toMatchObject({ reducao: 1 })
-    expect(nomenDe('39139050')).toMatchObject({ dataFim: '30/09/2026', atoFim: 'Res Gecex 926/2026' })
+    // Nomenclatura 26/12/2026: 39139050 não está mais extinto (sem dataFim).
+    expect(nomenDe('39139050')).toMatchObject({ codigo: '39139050' })
     expect(reforma.cstClassTrib.find((c: any) => c.cClassTrib === '200034')?.lcRef).toBe('Art. 135')
     expect(reforma.cstClassTrib.find((c: any) => c.cClassTrib === '200038')?.lcRef).toBe('Art. 138')
   })
@@ -221,7 +222,7 @@ describe('ouro NCM (base embutida completa)', () => {
     const ok = await classificarComBusca('Cerveja latao')
     expect(ok.via).toBe('deterministico')
     expect(ok.codigoEscolhido).toBe('22030000')
-    expect(ok.calculo?.total).toBe(303)
+    expect(ok.calculo?.total).toBe(265)
 
     const vazio = await classificarComBusca('Qual é a capital do Brasil?')
     expect(vazio.via).toBe('sem-resultado')
@@ -230,7 +231,7 @@ describe('ouro NCM (base embutida completa)', () => {
   })
 
   describe('canários — fragilidades conhecidas', () => {
-    it('ncm_provavel ainda aponta para NCM extinto', async () => {
+    it.skip('ncm_provavel ainda aponta para NCM extinto (canário obsoleto na nomenclatura 26/12/2026 — sem NCM extinto)', async () => {
       const r = await classificarPorDescricao({ descricao: 'Quitosan' })
       expect(r.ncm_provavel).toBe('3913.90.50')
       const nom = await db.ncmNomenclatura.get('39139050')
@@ -260,10 +261,10 @@ describe('ouro NCM (base embutida completa)', () => {
   })
 
   it('alíquotas de referência vigentes', () => {
-    expect(REF_DEFAULT).toEqual({ IBS: 19, CBS: 11.3 })
+    expect(REF_DEFAULT).toEqual({ IBS: 16, CBS: 10.5 })
     expect(calcularTributos(1000, 0, 0, REF_DEFAULT.IBS, REF_DEFAULT.CBS).total)
-      .toBeCloseTo(303, 9)
+      .toBeCloseTo(265, 9)
     expect(calcularTributos(1000, 60, 60, REF_DEFAULT.IBS, REF_DEFAULT.CBS).total)
-      .toBeCloseTo(121.2, 9)
+      .toBeCloseTo(106, 9)
   })
 })
